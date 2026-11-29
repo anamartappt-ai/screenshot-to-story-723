@@ -1,7 +1,7 @@
 export const offer = {
-  originalPrice: 19.9,
-  price: 9.9,
-  installmentsText: "3x de R$ 3,53",
+  originalPrice: 67.0,
+  price: 27.0,
+  installmentsText: "3x de R$ 9,68",
   checkoutUrl: "https://pay.hotmart.com/P108316406G?off=oj3ee7ip&checkoutMode=10",
   marketValues: [397, 147, 97, 67],
 };
