@@ -148,13 +148,7 @@ export function Index() {
         <div className="mx-auto mt-10 grid max-w-5xl gap-5 md:grid-cols-2">
           {entregaveis.map(([n, t, d]) => (
             <div key={n} className="rounded-2xl bg-card p-6 shadow-md">
-              <div className="mb-5 flex min-h-40 items-center justify-center rounded-xl bg-sage p-5" aria-hidden="true">
-                <div className={`flex min-h-32 w-44 flex-col justify-between rounded-r-lg border-l-8 border-cta p-4 shadow-lg ${n === "02" ? "bg-forest text-primary-foreground" : "bg-card text-forest"}`}>
-                  <span className="text-xs font-semibold uppercase tracking-wider">{Number(n) <= 4 ? "Material digital" : "Bônus especial"} · {n}</span>
-                  <span className="font-display text-base font-bold leading-tight">{t}</span>
-                  <span className="text-xs">Roteiro do Desarme Mental</span>
-                </div>
-              </div>
+              <img src={`/material-${n}.jpg`} alt={`Ilustração: ${t}`} width={720} height={480} loading="lazy" className="mb-5 aspect-[3/2] w-full rounded-xl object-cover" />
               <span className="font-display text-2xl font-extrabold text-cta">{n}</span>
               <h3 className="mt-2 text-xl font-extrabold text-forest">{t}</h3>
               <p className="mt-2 text-sm text-muted-foreground">{d}</p>
@@ -304,7 +298,7 @@ function PilarCard({ icon: Icon, titulo, texto }: { icon: typeof Wind; titulo: s
 }
 
 // Publicar somente após confirmar a licença comercial do áudio.
-const BREATHING_AUDIO_SRC = "/atencao-respiracao-consciente.mp3";
+const BREATHING_AUDIO_SRC = "/Audio_1_Respiracao_pausas_limpas.mp3";
 
 function BreathingAudio() {
   if (!BREATHING_AUDIO_SRC) return null;
