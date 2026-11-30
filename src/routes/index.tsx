@@ -53,13 +53,13 @@ const entregaveis = [
   ["02", "Protocolo Noturno de Descompressão", "Práticas para organizar os pensamentos e preparar-se para o descanso."],
   ["03", "Guia Prático de Intervenção Rápida", "Intervenções breves para momentos de sobrecarga cotidiana."],
   ["04", "Fichas Diárias de Aplicação e Autoavaliação", "Material para acompanhar as práticas e registrar percepções pessoais."],
-  ["05", "Masterclass Ao Vivo “O Equilíbrio é Possível”", "Encontro ao vivo no dia 14/12, às 19h30, pelo Google Meet, com uma prática terapêutica conduzida por Ana Marta. Ao confirmar sua compra, você entra no grupo Viver Sem Ansiedade para receber todas as informações e orientações do encontro."],
+  ["05", "Masterclass Ao Vivo “O Equilíbrio é Possível”", "Um encontro exclusivo ao vivo, dia 14/12, às 19h30, pelo Google Meet. Você conhecerá novas intervenções práticas para lidar com a sobrecarga mental, compreender seus padrões de pensamento e cultivar equilíbrio emocional, com orientação de Ana Marta. Participe também de um momento de interação e esclarecimento de dúvidas. As informações de acesso serão enviadas pelo grupo Viver Sem Ansiedade."],
   ["06", "Presente Surpresa de Acolhimento", "Um presente especial preparado para acolher quem participar da Masterclass Ao Vivo e aprofundar a sua jornada de equilíbrio e autorregulação."],
 ];
 const faq = [
   ["Quanto tempo vou precisar por dia?", "Apenas de 3 a 5 minutos. O protocolo foi pensado para caber em rotinas corridas, sem exigir horas de meditação."],
   ["Como vou receber o material?", "Logo após a confirmação do pagamento, você recebe o acesso completo no seu e-mail. Na página de confirmação, você também encontra o botão para entrar no grupo Viver Sem Ansiedade, onde receberá todas as informações da Masterclass Ao Vivo."],
-  ["Quando acontece a Masterclass Ao Vivo?", "O encontro ao vivo “O Equilíbrio é Possível” acontece no dia 14/12, às 19h30, pelo Google Meet, com uma prática terapêutica guiada. Todas as informações, orientações e o link da sala são enviados dentro do grupo Viver Sem Ansiedade."],
+  ["Quando acontece a Masterclass Ao Vivo?", "O encontro “O Equilíbrio é Possível” acontece no dia 14/12, às 19h30, pelo Google Meet. Você vivenciará novas intervenções guiadas, aprofundará seu aprendizado e poderá esclarecer dúvidas. O link de acesso será enviado pelo grupo Viver Sem Ansiedade."],
   ["Preciso ter experiência com meditação ou terapia?", "Não. Os exercícios são simples, guiados passo a passo e apresentados passo a passo. Respeite seus limites e interrompa se sentir desconforto."],
   ["Posso ler no celular?", "Sim! O material funciona no celular, tablet ou computador, e você também pode imprimir as fichas se preferir."],
   ["E se eu não gostar?", "Você tem 7 dias de garantia incondicional a partir da compra. Solicite o reembolso pela Hotmart, sem precisar comprovar resultados."],
