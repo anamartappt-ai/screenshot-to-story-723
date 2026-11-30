@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Check, ShieldCheck, Lock, Mail, ChevronDown, AlertTriangle, Zap, Wind, PenLine, HeartHandshake, MoonStar, FileDown, CircleCheck, ArrowUp } from "lucide-react";
+import { Check, ShieldCheck, Lock, Mail, ChevronDown, Zap, Wind, PenLine, HeartHandshake, MoonStar, FileDown, CircleCheck, ArrowUp } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import mockup from "@/assets/roteiro-mockup.jpg";
 import { formatBRL, marketTotal, offer } from "@/lib/offer";
 
 const HOTMART_URL = offer.checkoutUrl;
@@ -28,22 +29,18 @@ export const Route = createFileRoute("/")({
 });
 
 const beneficios = [
-  ["Desligar o alerta da cabeça", "Parar de sofrer por antecipação sem precisar meditar horas à força."],
-  ["Dormir sem o peso das pendências", "Esvaziando a mente no papel antes de deitar."],
-  ["Destravar as tensões físicas", "Soltar a mordida travada, os ombros rígidos e o peito apertado."],
-  ["Cortar pensamentos em loop", "Interromper a ruminação de conversas e problemas passados."],
-  ["Pausar antes de reagir no impulso", "Ter clareza e autocontrole diante da pressão."],
-  ["Recuperar a sua presença diária", "Sentir calma e leveza ao longo de toda a rotina."],
+  "Organizar o excesso de pensamentos.",
+  "Desenvolver uma rotina de preparação para o descanso.",
+  "Lidar com as tensões do cotidiano.",
+  "Reconhecer padrões de pensamentos repetitivos.",
+  "Fazer pequenas pausas antes de reagir impulsivamente.",
+  "Cultivar presença, clareza e equilíbrio.",
 ];
 const dores = [
-  "Deita na cama exausta, mas a cabeça não desliga de jeito nenhum.",
-  "Passa o dia com a sensação de estar sempre devendo algo a alguém.",
-  "Sente um aperto constante no peito ou uma respiração curta e superficial.",
-  "Se pega com a mandíbula travada ou os ombros doloridos de tanta tensão.",
-  "Já tentou chás, aplicativos e dicas soltas, mas nada alivia a agitação.",
-  "Perde a paciência por bobagens e depois sente culpa e frustração.",
-  "Tem dificuldade de foco porque a mente viaja logo para o pior cenário.",
-  "Sente que carrega o mundo nas costas e não tem 5 minutos de paz.",
+  "Muitas responsabilidades e pouco espaço para si.",
+  "Dificuldade de descansar, mesmo quando o dia termina.",
+  "Preocupações que voltam à mente repetidas vezes.",
+  "Falta de tempo para o próprio autocuidado.",
 ];
 const pilares = [
   { icon: Wind, titulo: "Respiração e Desarme Somático", texto: "Técnicas para acalmar o corpo e desligar o alarme físico da ansiedade." },
@@ -52,10 +49,10 @@ const pilares = [
   { icon: MoonStar, titulo: "Higiene e Descompressão Noturna", texto: "Rotina de fim de dia para cessar o fluxo de pensamentos e dormir reparador." },
 ];
 const entregaveis = [
-  ["01", "O Roteiro do Desarme Mental", "Protocolo Prático de 21 Dias: o núcleo da sua rotina diária, estruturado em 3 ciclos práticos (Fisiológico, Cognitivo e Comportamental) para desativar a sobrecarga mental de forma progressiva."],
-  ["02", "Protocolo Noturno de Descompressão", "A rotina prática para aplicar antes de deitar, cessando o fluxo acelerado de pensamentos e preparando o corpo para o sono reparador."],
-  ["03", "Guia Prático de Intervenção Rápida (Anti-Crise)", "Exercícios somáticos pontuais de 2 a 3 minutos para momentos em que surge o pico de estresse, bloqueio ou sobrecarga no dia a dia."],
-  ["04", "Fichas Diárias de Aplicação e Autoavaliação", "Formato imprimível: as matrizes práticas para imprimir ou preencher digitalmente, acompanhando a execução dos exercícios e a sua autoavaliação e o alívio da sobrecarga ao longo dos 21 dias."],
+  ["01", "O Roteiro do Desarme Mental", "Plano prático de 21 dias, organizado em três ciclos de desenvolvimento."],
+  ["02", "Protocolo Noturno de Descompressão", "Práticas para organizar os pensamentos e preparar-se para o descanso."],
+  ["03", "Guia Prático de Intervenção Rápida", "Intervenções breves para momentos de sobrecarga cotidiana."],
+  ["04", "Fichas Diárias de Aplicação e Autoavaliação", "Material para acompanhar as práticas e registrar percepções pessoais."],
   ["05", "Masterclass Ao Vivo “O Equilíbrio é Possível”", "Encontro ao vivo no dia 14/12, às 19h30, pelo Google Meet, com uma prática terapêutica conduzida por Ana Marta. Ao confirmar sua compra, você entra no grupo Viver Sem Ansiedade para receber todas as informações e orientações do encontro."],
   ["06", "Presente Surpresa de Acolhimento", "Um presente especial preparado para acolher quem participar da Masterclass Ao Vivo e aprofundar a sua jornada de equilíbrio e autorregulação."],
 ];
@@ -96,55 +93,43 @@ export function Index() {
             PROTOCOLO DIÁRIO DE 21 DIAS • 3 A 5 MINUTOS POR DIA
           </span>
           <h1 className="mx-auto mt-5 max-w-4xl text-3xl font-extrabold leading-tight text-forest md:text-5xl">
-            E se, em vez de passar noites em claro com a mente acelerada e exausta pela ansiedade, você pudesse desligar o alerta da cabeça em menos de 5 minutos?
+            Quando o corpo pede descanso, mas a mente continua trabalhando.
           </h1>
           <p className="mx-auto mt-5 max-w-3xl text-lg text-muted-foreground">
-            Um plano de ação prático baseado em Neurociência Aplicada e Psicoterapia Positiva para cortar a ruminação mental, destravar as tensões do corpo e devolver a sua presença. Sem teorias cansativas.
+            Um roteiro prático de 21 dias, com intervenções de apenas 3 a 5 minutos por dia, para organizar os pensamentos, lidar com as tensões do cotidiano e cultivar momentos de tranquilidade. Fundamentado em Psicologia Positiva e Neurociência Aplicada.
           </p>
 
-          {/* Facilitadora ao centro + 4 pilares ao redor */}
-          <div className="mx-auto mt-12 grid max-w-5xl items-center gap-6 lg:grid-cols-[1fr_auto_1fr]">
-            <div className="order-2 grid gap-4 sm:grid-cols-2 lg:order-none lg:grid-cols-1">
-              {pilares.slice(0, 2).map((p) => (
-                <PilarCard key={p.titulo} {...p} />
-              ))}
-            </div>
-            <div className="order-1 flex justify-center lg:order-none">
-              <div className="relative">
-                <img
-                  src="/ana-marta.jpg"
-                  alt="Facilitadora do Roteiro do Desarme Mental"
-                  width={768}
-                  height={1024}
-                  className="aspect-square w-72 max-w-full rounded-full border-8 border-card object-cover shadow-2xl md:w-96 lg:w-[420px]"
-                />
-                <span className="absolute -bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-forest px-4 py-1.5 text-xs font-extrabold tracking-wide text-primary-foreground shadow-lg">
-                  Sua facilitadora no Desarme Mental
-                </span>
-              </div>
-            </div>
-            <div className="order-3 grid gap-4 sm:grid-cols-2 lg:order-none lg:grid-cols-1">
-              {pilares.slice(2, 4).map((p) => (
-                <PilarCard key={p.titulo} {...p} />
-              ))}
+          <div className="mx-auto mt-10 grid max-w-5xl items-center gap-8 md:grid-cols-2">
+            <img src={mockup} alt="Capa e materiais do Roteiro do Desarme Mental" width={1024} height={1024} className="mx-auto w-full max-w-md rounded-3xl shadow-2xl" />
+            <div className="rounded-3xl bg-card p-6 text-center shadow-lg md:p-8">
+              <p className="text-base text-muted-foreground">De <span className="line-through">{formatBRL(offer.originalPrice)}</span> por apenas</p>
+              <p className="mt-1 font-display text-5xl font-extrabold text-forest">{formatBRL(offer.price)}</p>
+              <p className="mt-1 text-sm text-muted-foreground">ou {offer.installmentsText} no cartão</p>
+              <Cta className="pulse-soft mt-6 w-full text-lg">QUERO COMEÇAR HOJE</Cta>
+              <ul className="mt-5 grid gap-2 text-left text-sm font-semibold text-forest">
+                <li className="flex items-center gap-2"><Mail className="h-4 w-4 text-cta" /> Acesso imediato no e-mail</li>
+                <li className="flex items-center gap-2"><Lock className="h-4 w-4 text-cta" /> Acesso vitalício</li>
+                <li className="flex items-center gap-2"><ShieldCheck className="h-4 w-4 text-cta" /> Garantia incondicional de 7 dias</li>
+              </ul>
             </div>
           </div>
 
-          <div className="mt-10">
-            <Cta className="pulse-soft text-lg">ACESSAR O ROTEIRO DO DESARME MENTAL</Cta>
-            <p className="mt-3 text-center text-xs text-muted-foreground">Compra 100% segura • Acesso vitalício • Garantia incondicional de 7 dias</p>
+          <div className="mx-auto mt-12 grid max-w-5xl gap-4 text-left sm:grid-cols-2 lg:grid-cols-4">
+            {pilares.map((p) => <PilarCard key={p.titulo} {...p} />)}
           </div>
         </div>
       </section>
 
+      <BreathingAudio />
+
       {/* BENEFÍCIOS */}
       <section className="bg-forest px-4 py-16">
-        <h2 className="text-center text-3xl font-extrabold text-primary-foreground md:text-4xl">Ao fim dos 21 dias, você vai:</h2>
+        <h2 className="text-center text-3xl font-extrabold text-primary-foreground md:text-4xl">O que você aprenderá ao longo dos 21 dias</h2>
         <div className="mx-auto mt-10 grid max-w-6xl gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {beneficios.map(([t, d]) => (
-            <div key={t} className="flex gap-3 rounded-2xl bg-card p-5 shadow-md">
+          {beneficios.map((t) => (
+            <div key={t} className="flex items-center gap-3 rounded-2xl bg-card p-5 shadow-md">
               <Check className="h-7 w-7 shrink-0 rounded-full bg-cta p-1 text-cta-foreground" />
-              <div><h3 className="font-sans font-extrabold text-forest">{t}</h3><p className="mt-1 text-sm text-muted-foreground">{d}</p></div>
+              <h3 className="font-sans font-extrabold text-forest">{t}</h3>
             </div>
           ))}
         </div>
@@ -152,13 +137,13 @@ export function Index() {
 
       {/* DORES */}
       <section className="px-4 py-16">
-        <h2 className="text-center text-3xl font-extrabold text-forest md:text-4xl">O Roteiro é para você que…</h2>
+        <h2 className="text-center text-3xl font-extrabold text-forest md:text-4xl">Talvez você se reconheça em algum destes momentos</h2>
         <div className="mx-auto mt-10 grid max-w-6xl gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {dores.map((d) => <div key={d} className="rounded-2xl bg-blush p-5 text-sm font-semibold">{d}</div>)}
         </div>
         <div className="mx-auto mt-8 flex max-w-4xl gap-4 rounded-2xl border-2 border-warning-foreground/30 bg-warning p-6 text-warning-foreground">
-          <AlertTriangle className="h-8 w-8 shrink-0" />
-          <p className="font-semibold">Se você se identificou com pelo menos 2 situações acima, o problema não é você: é apenas o alarme do seu corpo que ficou travado. <strong>O Desarme Mental foi feito para você.</strong></p>
+          <HeartHandshake className="h-8 w-8 shrink-0" />
+          <p className="font-semibold">Se algo disso faz parte da sua rotina, o Roteiro oferece pequenas pausas diárias para cuidar de si com mais leveza, no seu ritmo.</p>
         </div>
       </section>
 
@@ -335,5 +320,22 @@ function PilarCard({ icon: Icon, titulo, texto }: { icon: typeof Wind; titulo: s
         <p className="mt-1 text-xs text-muted-foreground">{texto}</p>
       </div>
     </div>
+  );
+}
+
+// Preencha com o caminho do MP3 real (ex.: "/pausa-guiada.mp3") para exibir a seção.
+const BREATHING_AUDIO_SRC: string | null = null;
+
+function BreathingAudio() {
+  if (!BREATHING_AUDIO_SRC) return null;
+  return (
+    <section className="bg-gradient-to-b from-background to-sage px-4 py-16">
+      <div className="mx-auto max-w-xl rounded-3xl bg-card p-8 text-center shadow-lg">
+        <Wind className="mx-auto h-10 w-10 text-cta" />
+        <h2 className="mt-4 text-3xl font-extrabold text-forest">Experimente uma pequena pausa antes de começar.</h2>
+        <p className="mt-3 text-muted-foreground">Conheça uma breve prática guiada de respiração consciente e descubra como é simples reservar alguns minutos para cuidar de si.</p>
+        <audio controls preload="none" src={BREATHING_AUDIO_SRC} className="mt-6 w-full">Seu navegador não reproduz áudio.</audio>
+      </div>
+    </section>
   );
 }

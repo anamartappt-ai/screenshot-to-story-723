@@ -1,7 +1,7 @@
 import { render, screen, cleanup } from "@testing-library/react";
 import { afterEach, describe, expect, it } from "vitest";
 import { Index } from "@/routes/index";
-import { masterclass, offer } from "@/lib/offer";
+import { offer } from "@/lib/offer";
 
 afterEach(cleanup);
 
@@ -20,11 +20,4 @@ describe("Purchase checkout", () => {
     }
   });
 
-  it("opens the masterclass WhatsApp group in a new tab", () => {
-    render(<Index />);
-    const link = screen.getByRole("link", { name: /Entrar no Grupo do WhatsApp para a Masterclass/i });
-    expect(link).toHaveAttribute("href", masterclass.whatsappUrl);
-    expect(link).toHaveAttribute("target", "_blank");
-    expect(link).toHaveAttribute("rel", "noopener noreferrer");
-  });
 });
